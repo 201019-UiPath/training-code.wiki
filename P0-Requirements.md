@@ -27,10 +27,14 @@ Add as much models as you would need for your design
 - Logging (to a file, no logging to the console)
 - At least 10 unit tests
 - Data should be persisted, (no data should be hard coded)
-- Look into serializing your data and storing them on files
+- You should use a DB to store data
+- DB structure should be 3NF
+- Should have an ER Diagram
 - Code should have xml documentation
 
 ## Tech Stack
 - C#
 - Xunit 
+- PostgreSQL DB (or some other DB dialect)
+- EF Core
 - Serilog or Nlog (or any other logging frameworks)
